@@ -1,0 +1,1 @@
+To install iS3D, one can do
